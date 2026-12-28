@@ -1,0 +1,9 @@
+{
+  "svgPath": "washdrone.svg",
+  "svgFilename": "washdrone.svg",
+  "brandColor": "#f2ede4",
+  "tone": "neutral",
+  "motion": "float-spin",
+  "rotateSpeed": 0.3,
+  "source": "https://washdrone.se/assets/washdrone-logo-new-KjlAdH0V.webp"
+}
